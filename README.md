@@ -1,26 +1,25 @@
-I'm a brand messaging consultant building my own tools for myself and my clients.
+I'm a brand strategist building tools for my clients.
 
-I run The Distilled Brand® — a one-person consultancy that helps founders and technical experts distill what they know into something a buyer can act on. Before this, I spent years in operations reducing complexity in processes and manufacturing lines via Lean Manufacturing, Six Sigma, and as a scrum master at Ingersoll Rand and Allegion, which is where the distillation metaphor comes from: strip out everything that doesn't belong until only the signal is left.
+I run The Distilled Brand®, a one-person consultancy for experts, like consultants, founders, and sales reps whose expertise is stronger than their message. I use The Distilled Brand Method™ to turn what you know into the reason clients choose you.
 
-Most of what lives here is infrastructure for that work.
+Before The Distilled Brand®, I spent 20+ years in operations, taking complexity out of processes and manufacturing lines as a lean manufacturing practitioner and Six Sigma Black Belt. Operations is where I learned that distillation removes the noise from processes that doesn't belong, so that only the signal is left. I've carried this approach into my work with clients and The Distilled Brand Method™.
 
-What I'm currently building
+Most of what lives here is infrastructure for client work, so the repos stay private since they serve the practice and the people I work with.
 
-TDB Client Tools Hub — Next.js, TypeScript, Tailwind, Clerk, Vercel. Client-facing diagnostics and workflow tools that run the Distilled Brand Method™ without me in the room.
+## What I'm building
 
-The Distilled Brand Ratio™ Quiz — Five-dimension assessment (Position, Message, Offer, Voice, Signal) scoring a brand as RAW, FILTERED, or DISTILLED.
+**The Proof Test™**: A short assessment that gauges how diluted your signal is.
 
-Claude Skills — A working set of skills that run my content, email, and client delivery systems. Brand guidelines as executable constraints rather than a PDF nobody opens.
+**Client tools hub**: Diagnostics and workflow tools that run the Method with clients.
 
-I've written two books:
-CareerKred (2017) — building digital credibility for your career
-LinkedIn Made Simple (2022, with Andy Foote)
-PROOF — in progress
+**Skills and systems.** Tools that run content, email, and delivery from defined brand guidelines, so the rules and workflows do the work.
 
-Background
+## Books on branding for experts:
 
-One of StoryBrand's original 20 certified Guides. Level C certified brand strategist. Six Sigma before any of it.Translating my operational skills into marketing. 
+1. **PROOF.** Distill your expertise into the reason clients choose you. 
+2. **LinkedIn Made Simple.** Fat strategies in a thin book with Andy Foote.
+3. **CareerKred.** Four simple steps to build your digital brand and boost credibility in your career. 
 
-Based in Goodyear, AZ.
+I'm based in Goodyear, AZ.
 
-📬 thedistilledbrand.com · 💼 LinkedIn
+[thedistilledbrand.com](https://thedistilledbrand.com) • [ryanrhoten.com](https://ryanrhoten.com) • [LinkedIn](https://linkedin.com/in/ryanrhoten) • [X](https://x.com/RyanRhoten)
